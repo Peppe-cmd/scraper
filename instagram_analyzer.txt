@@ -1,0 +1,8 @@
+instagram_analyzer/
+│
+├── agente.py
+├── analyzer.py
+├── exporter.py
+├── requirements.txt
+│
+└── output/
