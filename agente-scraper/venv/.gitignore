@@ -1,0 +1,10 @@
+agente-scraper/
+│
+├── main.py
+├── modello.py
+├── automazione.py
+├── agente.py
+├── test_modello.py
+├── test_automazione.py
+│
+└── venv313/
